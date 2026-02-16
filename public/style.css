@@ -1,0 +1,36 @@
+body{
+ background:#0b5;
+ font-family:arial;
+ text-align:center;
+}
+
+#mesa{
+ display:flex;
+ justify-content:center;
+ gap:40px;
+ margin:20px;
+}
+
+.jogador{
+ background:#fff;
+ padding:10px;
+ border-radius:12px;
+ min-width:120px;
+}
+
+.carta{
+ width:70px;
+ transition:0.25s;
+ cursor:pointer;
+}
+
+.carta:hover{
+ transform:translateY(-10px) scale(1.05);
+}
+
+#mao{
+ position:fixed;
+ bottom:10px;
+ left:50%;
+ transform:translateX(-50%);
+}
